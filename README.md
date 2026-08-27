@@ -1,2 +1,3 @@
-# Blockchain-Network-BCN
+# Blockchain  
+Símbolo:  BCH  
 La moneda Blockchain BCN
